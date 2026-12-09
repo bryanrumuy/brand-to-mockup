@@ -1,0 +1,26 @@
+{
+  "slug": "harrow-slate-roofing",
+  "name": "Harrow Slate Roofing",
+  "conversionGoal": "estimate",
+  "sections": [
+    "nav/bar",
+    "hero/slate-field",
+    "services/house-section",
+    "proof/sample-report",
+    "pricing/range-table",
+    "contact/unfinished-course",
+    "footer/eave"
+  ],
+  "images": [],
+  "screenshots": {
+    "desktop": "screenshots/desktop.jpg",
+    "mobile": "screenshots/mobile.jpg"
+  },
+  "timing": {
+    "validateMs": 14,
+    "assembleMs": 35,
+    "screenshotsMs": 2965,
+    "totalMs": 3013
+  },
+  "measuredAt": "2026-12-09T03:42:12.264Z"
+}

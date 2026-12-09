@@ -1,0 +1,698 @@
+{
+  "slug": "harrow-slate-roofing",
+  "name": "Harrow Slate Roofing",
+  "industry": "Roofing contractor — slate, tile, copper and asphalt",
+  "conversionGoal": "estimate",
+  "tone": {
+    "keywords": [
+      "solid",
+      "crafted",
+      "accountable"
+    ],
+    "voice": "A slater who explains the roof like a craftsman: plain words, real materials, real prices, no hype.",
+    "avoid": [
+      "storm-chaser urgency",
+      "fake scarcity",
+      "superlatives"
+    ]
+  },
+  "meta": {
+    "lang": "en",
+    "title": "Harrow Slate Roofing — Slate, tile and copper roofing in the Lehigh Valley",
+    "description": "Slate, tile, copper and asphalt roof repair and replacement in the Lehigh Valley, Pennsylvania. Free inspections with a written, line-item estimate."
+  },
+  "business": {
+    "phone": "(610) 555-0148",
+    "phoneHref": "tel:+16105550148",
+    "hours": "Mon–Sat, 7 am – 6 pm",
+    "address": [
+      "2210 Ore Mill Road",
+      "Bethlehem, PA 18015"
+    ]
+  },
+  "ui": {
+    "skipToContent": "Skip to content",
+    "navLabel": "Main",
+    "mobileNavLabel": "Mobile",
+    "menuOpen": "Menu",
+    "menuClose": "Close"
+  },
+  "fonts": [
+    {
+      "family": "Marcellus",
+      "src": "@fontsource/marcellus/files/marcellus-latin-400-normal.woff2",
+      "weight": 400
+    },
+    {
+      "family": "Public Sans Variable",
+      "src": "@fontsource-variable/public-sans/files/public-sans-latin-wght-normal.woff2",
+      "weight": "100 900"
+    }
+  ],
+  "tokens": {
+    "color": {
+      "bg": "#F2EFE9",
+      "surface": "#E7E2D9",
+      "ink": "#1E2428",
+      "inkMuted": "#4F5960",
+      "line": "#D6CFC3",
+      "lineStrong": "#7A8088",
+      "field": "#FBFAF7",
+      "accent": "#9C5428",
+      "accentHover": "#7F421D",
+      "onAccent": "#FBFAF7",
+      "accentText": "#8E4A22",
+      "inverseBg": "#1E2428",
+      "inverseInk": "#F2EFE9",
+      "inverseMuted": "#AAB3B8",
+      "inverseLine": "#3A4349",
+      "inverseAccentText": "#DB9A68",
+      "focus": "#2E6E61",
+      "inverseFocus": "#7FC1AE"
+    },
+    "font": {
+      "display": "'Marcellus', 'Trajan Pro', Georgia, serif",
+      "body": "'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif",
+      "label": "'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif",
+      "button": "'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif",
+      "wordmark": "'Marcellus', 'Trajan Pro', Georgia, serif"
+    },
+    "type": {
+      "display": "clamp(3.25rem, 6.4vw, 6.25rem)",
+      "displayMobile": "clamp(2.5rem, 11.5vw, 3.25rem)",
+      "h2": "clamp(2.5rem, 4.6vw, 4.5rem)",
+      "h2Small": "clamp(2rem, 3vw, 2.75rem)",
+      "h3": "clamp(1.375rem, 1.8vw, 1.625rem)",
+      "lead": "clamp(1.125rem, 1.35vw, 1.25rem)",
+      "body": "1.0625rem",
+      "small": "0.9375rem",
+      "label": "0.875rem",
+      "button": "1rem",
+      "huge": "clamp(3rem, 5.5vw, 5.5rem)",
+      "phoneMobile": "clamp(2.25rem, 11vw, 3rem)",
+      "wordmark": "1.5rem",
+      "footerMark": "clamp(3rem, 13vw, 12rem)"
+    },
+    "leading": {
+      "display": "1.02",
+      "heading": "1.08",
+      "lead": "1.5",
+      "body": "1.6",
+      "tight": "1.2"
+    },
+    "weight": {
+      "display": "400",
+      "heading": "400",
+      "body": "400",
+      "strong": "600",
+      "label": "500",
+      "wordmark": "400"
+    },
+    "tracking": {
+      "display": "-0.005em",
+      "heading": "0",
+      "label": "0.01em",
+      "button": "0.005em",
+      "wordmark": "0.02em"
+    },
+    "case": {
+      "display": "none",
+      "heading": "none",
+      "label": "none",
+      "button": "none",
+      "wordmark": "none"
+    },
+    "stretch": {
+      "display": "100%",
+      "heading": "100%",
+      "button": "100%"
+    },
+    "space": {
+      "3xs": "0.25rem",
+      "2xs": "0.5rem",
+      "xs": "0.75rem",
+      "s": "1rem",
+      "m": "1.5rem",
+      "l": "2rem",
+      "xl": "3rem",
+      "2xl": "4.5rem",
+      "3xl": "7rem",
+      "4xl": "10rem",
+      "section": "clamp(4.5rem, 9vw, 8.5rem)"
+    },
+    "radius": {
+      "control": "2px",
+      "media": "0",
+      "round": "50%"
+    },
+    "line": {
+      "hairline": "1px",
+      "rule": "2px",
+      "heavy": "6px",
+      "focus": "3px"
+    },
+    "layout": {
+      "max": "90rem",
+      "gutter": "clamp(1.25rem, 3vw, 3rem)",
+      "measure": "36rem",
+      "navHeight": "4.5rem",
+      "hit": "3rem",
+      "footerCol": "12rem"
+    },
+    "motion": {
+      "fast": "160ms",
+      "slow": "480ms",
+      "settle": "900ms",
+      "ease": "cubic-bezier(0.2, 0.7, 0.2, 1)"
+    },
+    "brand": {
+      "slateBlue": "#59666F",
+      "slatePlum": "#5E4B59",
+      "slateGreen": "#4D645D",
+      "copper": "#B5703F",
+      "copperDark": "#6E3A1A",
+      "patina": "#4F9583",
+      "patinaText": "#2E6E61",
+      "felt": "#2A2522",
+      "shadow": "#141A1E",
+      "heroMax": "60rem",
+      "heroCopy": "38rem",
+      "noteWidth": "21rem",
+      "noteTerm": "5rem",
+      "heroTopMobile": "6.5rem",
+      "heroBottomMobile": "12rem",
+      "phoneFit": "12.5cqi",
+      "batten": "#E3DDD2",
+      "heroIndent": "clamp(0rem, 6vw, 6.5rem)",
+      "stoneLight": "#B9AE9B",
+      "stoneMid": "#9D927F",
+      "stoneWarm": "#A4876B",
+      "stoneDark": "#81776A",
+      "mortar": "#DAD3C5",
+      "trim": "#EEEAE1",
+      "glass": "#2E3A41",
+      "wood": "#B08A62",
+      "woodDark": "#6B5038",
+      "siding": "#CBC4B6",
+      "sidingLine": "#A29A8B",
+      "asphalt": "#3F4448",
+      "asphaltLight": "#575D62",
+      "door": "#34574F",
+      "paper": "#FBFAF7",
+      "spotSize": "2.25rem",
+      "figureTop": "6.5rem",
+      "bandHeight": "clamp(10rem, 18vw, 16.25rem)",
+      "bandOverlap": "4rem",
+      "copperLight": "#D3925F",
+      "eaveHeight": "clamp(5.5rem, 9vw, 8rem)",
+      "gutterSize": "1.25rem",
+      "reportTerm": "8.5rem",
+      "thumbsWidth": "36rem"
+    }
+  },
+  "images": {
+    "laying": {
+      "file": "hand-laying-slate.jpg",
+      "alt": "A roofer's gloved hand setting a new slate on a copper hook between weathered blue-gray slates.",
+      "width": 2400,
+      "height": 1000
+    },
+    "gutter": {
+      "file": "copper-gutter-detail.jpg",
+      "alt": "A copper half-round gutter and hanger under the slate eave of an old stone house.",
+      "width": 1600,
+      "height": 1200
+    },
+    "house": {
+      "file": "pennsylvania-stone-house.jpg",
+      "alt": "A fieldstone farmhouse with a slate roof and a stone chimney in the Lehigh Valley.",
+      "width": 1600,
+      "height": 1200
+    }
+  },
+  "sections": [
+    {
+      "type": "nav",
+      "variant": "bar",
+      "content": {
+        "style": "plain",
+        "sticky": true,
+        "wordmark": {
+          "primary": "Harrow Slate",
+          "secondary": "Roofing"
+        },
+        "links": [
+          {
+            "label": "Services",
+            "href": "#services"
+          },
+          {
+            "label": "How estimates work",
+            "href": "#process"
+          },
+          {
+            "label": "Prices",
+            "href": "#pricing"
+          },
+          {
+            "label": "Contact",
+            "href": "#contact"
+          }
+        ],
+        "showPhone": true,
+        "phoneLabel": "Call",
+        "cta": {
+          "label": "Free estimate",
+          "href": "#contact"
+        },
+        "actionBar": {
+          "call": "Call the office",
+          "cta": "Free estimate"
+        }
+      }
+    },
+    {
+      "type": "hero",
+      "variant": "slate-field",
+      "content": {
+        "seed": 7,
+        "headline": "Roofs built to *outlast the mortgage.*",
+        "lead": "We repair and replace slate, tile, copper and asphalt roofs across the Lehigh Valley. A roofer, not a salesperson, walks your roof, photographs every problem and sends a line-item estimate within two business days.",
+        "cta": {
+          "label": "Book a free inspection",
+          "href": "#contact"
+        },
+        "phoneLabel": "Or call",
+        "hint": "Tap the cracked slate to see what an inspection finds.",
+        "slateLabel": "Inspect the cracked copper slate",
+        "note": {
+          "title": "Sample inspection note",
+          "rows": [
+            {
+              "term": "Where",
+              "value": "South slope, 14th course up from the eave"
+            },
+            {
+              "term": "Found",
+              "value": "Slate cracked through and slipped two inches. Hook corroded."
+            },
+            {
+              "term": "Below",
+              "value": "Felt still dry. No damage to the deck."
+            },
+            {
+              "term": "Fix",
+              "value": "Replace with matched Vermont slate on a new copper hook."
+            }
+          ],
+          "priceLabel": "Slate repair visit",
+          "price": "from $450",
+          "close": "Close note"
+        }
+      }
+    },
+    {
+      "type": "services",
+      "variant": "house-section",
+      "id": "services",
+      "content": {
+        "title": "What we fix and build",
+        "intro": "Five kinds of work, one crew. We don't subcontract roofing, so the people who quote the job are the people on the ladder.",
+        "metaLabel": "Typical time on site",
+        "items": [
+          {
+            "spot": "slate",
+            "title": "Slate repair and replacement",
+            "text": "Cracked, slipped and missing slates replaced with matched stone from Pennsylvania and Vermont quarries. A full replacement only when the roof has truly reached the end.",
+            "points": [
+              "Matched by color, thickness and size",
+              "Copper nails and slate hooks, never roofing cement",
+              "Salvaged slate kept on site for future repairs"
+            ],
+            "scope": "1 day for most repairs"
+          },
+          {
+            "spot": "chimney",
+            "title": "Flashing and chimneys",
+            "text": "Step, counter and valley flashing in copper. Most of the leaks we're called about start here.",
+            "scope": "1–3 days"
+          },
+          {
+            "spot": "gutter",
+            "title": "Copper and built-in gutters",
+            "text": "Box gutters relined, half-rounds hung, downspouts rerouted away from foundations.",
+            "scope": "2–5 days"
+          },
+          {
+            "spot": "asphalt",
+            "title": "Asphalt roof replacement",
+            "text": "Tear-off to the deck, new underlayment, ice-and-water shield at eaves and valleys, ridge vents sized to the attic.",
+            "scope": "2–4 days"
+          },
+          {
+            "spot": "leak",
+            "title": "Storm and leak response",
+            "text": "A tarp on the roof within 24 hours of your call, then a proper repair once the weather allows.",
+            "scope": "Same week"
+          }
+        ],
+        "figureLabel": "Drawing of a Pennsylvania fieldstone house with a slate roof, cut open at one corner. Five numbered points mark where each kind of work happens.",
+        "layers": [
+          "Slate",
+          "Felt",
+          "Sheathing",
+          "Rafters"
+        ]
+      }
+    },
+    {
+      "type": "proof",
+      "variant": "sample-report",
+      "id": "process",
+      "content": {
+        "title": "How an estimate works",
+        "intro": "No pressure visit and no today-only price. Four steps, and you decide in your own time.",
+        "stamp": "Sample report",
+        "letterhead": {
+          "name": "Harrow Slate Roofing",
+          "line": "2210 Ore Mill Road, Bethlehem, PA 18015"
+        },
+        "meta": [
+          {
+            "term": "Property",
+            "value": "Fieldstone farmhouse, Hellertown"
+          },
+          {
+            "term": "Roof",
+            "value": "Slate from about 1910, asphalt rear wing"
+          },
+          {
+            "term": "Inspector",
+            "value": "Crew lead, Harrow Slate"
+          },
+          {
+            "term": "Report no.",
+            "value": "Sample 0148"
+          }
+        ],
+        "steps": [
+          {
+            "title": "Call or send the form",
+            "text": "Tell us what you're seeing: a ceiling stain, a slipped slate, a gutter spilling over. We book a visit within the week."
+          },
+          {
+            "title": "A roofer inspects",
+            "text": "On the roof, in the attic, along the gutters. We photograph everything, including what's still in good shape."
+          },
+          {
+            "title": "Written estimate in two days",
+            "text": "Line items for labor and materials, with options where they make sense. The price on paper is the price."
+          },
+          {
+            "title": "One crew, daily cleanup",
+            "text": "One crew lead from the first day to the last, and a magnetic sweep for nails every evening."
+          }
+        ],
+        "stages": [
+          {
+            "label": "Step 1 of 4",
+            "title": "Request",
+            "rows": [
+              {
+                "term": "Reported",
+                "value": "Brown stain on the back bedroom ceiling after heavy rain"
+              },
+              {
+                "term": "Visit booked",
+                "value": "Thursday, 9 am"
+              }
+            ]
+          },
+          {
+            "label": "Step 2 of 4",
+            "title": "Inspection",
+            "findings": {
+              "columns": [
+                "Where",
+                "Found",
+                "Condition"
+              ],
+              "rows": [
+                [
+                  "South slope, course 14",
+                  "Cracked slate, hook corroded",
+                  "Repair"
+                ],
+                [
+                  "Chimney",
+                  "Step flashing lifted on two courses",
+                  "Repair"
+                ],
+                [
+                  "Rear built-in gutter",
+                  "Lining split at a seam. This is the ceiling stain.",
+                  "Repair"
+                ]
+              ]
+            },
+            "photos": [
+              {
+                "image": "house",
+                "drawing": "house",
+                "caption": "Front of the house"
+              },
+              {
+                "image": "gutter",
+                "drawing": "gutter",
+                "caption": "Split seam, rear gutter"
+              },
+              {
+                "image": "laying",
+                "drawing": "laying",
+                "caption": "Matched slate, copper hook"
+              }
+            ]
+          },
+          {
+            "label": "Step 3 of 4",
+            "title": "Estimate",
+            "lines": {
+              "columns": [
+                "Work",
+                "Price"
+              ],
+              "rows": [
+                {
+                  "item": "Slate repair visit",
+                  "detail": "Up to 10 slates, matched, on new copper hooks",
+                  "price": "$450"
+                },
+                {
+                  "item": "Chimney reflashing",
+                  "detail": "Copper step and counter flashing",
+                  "price": "$1,400"
+                },
+                {
+                  "item": "Built-in gutter relining",
+                  "detail": "Copper, rear 40-foot run",
+                  "price": "$3,200"
+                }
+              ],
+              "totalLabel": "Total",
+              "total": "$5,050",
+              "note": "Free and valid for 60 days. 15-year workmanship warranty. No deposit for repairs."
+            }
+          },
+          {
+            "label": "Step 4 of 4",
+            "title": "Approval",
+            "text": "One crew lead and two roofers, start to finish. Magnetic nail sweep every evening.",
+            "sign": [
+              "Customer signature",
+              "Date"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "pricing",
+      "variant": "range-table",
+      "id": "pricing",
+      "content": {
+        "title": "What roof work costs here",
+        "intro": "Starting prices for work in the Lehigh Valley. Your written estimate replaces these with real numbers for your roof.",
+        "columns": {
+          "item": "Work",
+          "detail": "Scope",
+          "price": "Starting price"
+        },
+        "rows": [
+          {
+            "item": "Inspection and photo report",
+            "detail": "Roof, attic and gutters",
+            "price": "Free"
+          },
+          {
+            "item": "Slate repair visit",
+            "detail": "Up to 10 slates, matched",
+            "price": "$450",
+            "mark": "copper-slate"
+          },
+          {
+            "item": "Chimney reflashing",
+            "detail": "Copper step and counter flashing",
+            "price": "$1,400"
+          },
+          {
+            "item": "Built-in gutter relining",
+            "detail": "Copper, per 40-foot run",
+            "price": "$3,200"
+          },
+          {
+            "item": "Asphalt roof replacement",
+            "detail": "Typical 2,000 sq ft home",
+            "price": "$14,000"
+          },
+          {
+            "item": "Full slate roof",
+            "detail": "Priced after inspection",
+            "price": "Quoted"
+          }
+        ],
+        "note": "Prices include materials, labor, disposal and permits. Rotted decking is not included: we photograph it and price it separately before replacing any."
+      }
+    },
+    {
+      "type": "contact",
+      "variant": "unfinished-course",
+      "id": "contact",
+      "content": {
+        "title": "Get a written estimate",
+        "phoneLead": "Fastest: call the office",
+        "hoursLabel": "Office hours",
+        "officeLabel": "Office",
+        "area": "Serving Bethlehem, Allentown, Easton and towns within 40 miles.",
+        "form": {
+          "title": "Or tell us about the roof",
+          "intro": "We call back the same business day to book the inspection.",
+          "fields": [
+            {
+              "name": "name",
+              "label": "Name",
+              "type": "text",
+              "autocomplete": "name",
+              "required": true
+            },
+            {
+              "name": "phone",
+              "label": "Phone",
+              "type": "tel",
+              "autocomplete": "tel",
+              "required": true
+            },
+            {
+              "name": "address",
+              "label": "Street address or ZIP",
+              "type": "text",
+              "autocomplete": "street-address",
+              "wide": true
+            },
+            {
+              "name": "roof",
+              "label": "Roof type",
+              "type": "select",
+              "options": [
+                "Slate",
+                "Tile",
+                "Asphalt shingle",
+                "Copper or metal",
+                "Not sure"
+              ],
+              "placeholder": "Select"
+            },
+            {
+              "name": "urgency",
+              "label": "How soon?",
+              "type": "select",
+              "options": [
+                "Leaking now",
+                "This month",
+                "Planning ahead"
+              ],
+              "placeholder": "Select"
+            },
+            {
+              "name": "issue",
+              "label": "What are you seeing?",
+              "type": "textarea",
+              "hint": "A ceiling stain, missing slates, gutters spilling over…",
+              "wide": true
+            }
+          ],
+          "submit": "Request my estimate",
+          "demoNotice": "Demo form: nothing you type is sent or stored.",
+          "demoResult": "Thanks. This is a demo, so nothing was sent. On a live site, the office would call you back today."
+        }
+      }
+    },
+    {
+      "type": "footer",
+      "variant": "eave",
+      "content": {
+        "groups": [
+          {
+            "title": "Office",
+            "lines": [
+              "2210 Ore Mill Road",
+              "Bethlehem, PA 18015",
+              "(610) 555-0148",
+              "Mon–Sat, 7 am – 6 pm"
+            ]
+          },
+          {
+            "title": "Work",
+            "links": [
+              {
+                "label": "Slate repair",
+                "href": "#services"
+              },
+              {
+                "label": "Flashing and chimneys",
+                "href": "#services"
+              },
+              {
+                "label": "Gutters",
+                "href": "#services"
+              },
+              {
+                "label": "Asphalt replacement",
+                "href": "#services"
+              }
+            ]
+          },
+          {
+            "title": "Next step",
+            "links": [
+              {
+                "label": "How estimates work",
+                "href": "#process"
+              },
+              {
+                "label": "Prices",
+                "href": "#pricing"
+              },
+              {
+                "label": "Free estimate",
+                "href": "#contact"
+              }
+            ]
+          }
+        ],
+        "wordmark": "Harrow Slate",
+        "legal": "© 2026 Harrow Slate Roofing",
+        "note": "Harrow Slate Roofing is a fictional company created for a design demo."
+      }
+    }
+  ]
+}

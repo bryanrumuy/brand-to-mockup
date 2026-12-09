@@ -1,0 +1,100 @@
+.ft-eave { position: relative; overflow: hidden; }
+.ft-eave__roof { position: relative; }
+.ft-eave__svg { display: block; width: 100%; height: var(--brand-eave-height); }
+.ft-eave__fascia { height: var(--space-xs); background: var(--brand-trim); border-bottom: var(--line-hairline) solid var(--color-line-strong); }
+
+/* Half-round copper gutter: rolled bead, highlight, shaded belly, hangers. */
+.ft-eave__gutter {
+  position: relative;
+  height: var(--brand-gutter-size);
+  margin-top: calc(var(--space-xs) * -0.5);
+  background: linear-gradient(to bottom,
+    var(--brand-copper-light) 0 16%,
+    var(--brand-copper) 16% 26%,
+    var(--brand-copper-light) 26% 44%,
+    var(--brand-copper) 44% 70%,
+    var(--brand-copper-dark) 100%);
+}
+.ft-eave__gutter::before {
+  content: '';
+  position: absolute;
+  inset: calc(var(--brand-gutter-size) * -0.35) 0 calc(var(--brand-gutter-size) * 0.2);
+  background: repeating-linear-gradient(90deg,
+    transparent 0 calc(var(--space-3xl) - var(--line-rule)),
+    var(--brand-copper-dark) calc(var(--space-3xl) - var(--line-rule)) var(--space-3xl));
+}
+
+.ft-eave__wall { position: relative; background: var(--color-surface); padding-top: var(--space-2xl); padding-bottom: var(--space-l); }
+
+/* Downspout from the gutter outlet to the ground, with straps and an elbow. */
+.ft-eave__spout {
+  position: absolute;
+  top: 0;
+  bottom: var(--space-xl);
+  right: var(--layout-gutter);
+  width: var(--space-s);
+  background: linear-gradient(to right, var(--brand-copper) 0 14%, var(--brand-copper-light) 14% 38%, var(--brand-copper) 38% 70%, var(--brand-copper-dark) 100%);
+}
+.ft-eave__spout::before {
+  content: '';
+  position: absolute;
+  inset: var(--space-2xl) calc(var(--space-3xs) * -1) 0;
+  background: repeating-linear-gradient(to bottom,
+    transparent 0 calc(var(--space-4xl) - var(--space-3xs)),
+    var(--brand-copper-dark) calc(var(--space-4xl) - var(--space-3xs)) var(--space-4xl));
+}
+.ft-eave__spout::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: var(--space-l);
+  height: var(--space-s);
+  background: linear-gradient(to bottom, var(--brand-copper-light) 0 30%, var(--brand-copper) 30% 70%, var(--brand-copper-dark) 100%);
+}
+
+.ft-eave__inner {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--space-m);
+  row-gap: var(--space-xl);
+  padding-right: calc(var(--layout-gutter) + var(--space-xl));
+}
+.ft-eave__mark {
+  grid-column: 1 / span 4;
+  font-family: var(--font-display);
+  font-size: var(--type-h2-small);
+  line-height: var(--leading-heading);
+}
+.ft-eave__groups {
+  grid-column: 6 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-l) var(--space-m);
+}
+.ft-eave__group-title { font-size: var(--type-label); font-weight: var(--weight-body); color: var(--color-ink-muted); }
+.ft-eave__group ul { display: grid; gap: var(--space-2xs); margin-top: var(--space-s); list-style: none; padding: 0; }
+.ft-eave__group a { display: inline-block; padding-block: var(--space-3xs); text-decoration: none; background-image: linear-gradient(currentColor, currentColor); background-size: 0 var(--line-hairline); background-position: 0 100%; background-repeat: no-repeat; transition: background-size var(--motion-fast) var(--motion-ease); }
+.ft-eave__group a:hover { background-size: 100% var(--line-hairline); }
+.ft-eave__base {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-s) var(--space-xl);
+  padding-top: var(--space-m);
+  border-top: var(--line-hairline) solid var(--color-line-strong);
+  color: var(--color-ink-muted);
+}
+
+@media (max-width: 1023px) {
+  .ft-eave__mark, .ft-eave__groups { grid-column: 1 / -1; }
+}
+
+@media (max-width: 759px) {
+  .ft-eave__groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ft-eave__group:first-child { grid-column: 1 / -1; }
+  .ft-eave__base { flex-direction: column; }
+  .ft-eave__spout { width: var(--space-xs); right: var(--space-s); }
+  .ft-eave__inner { padding-right: calc(var(--layout-gutter) + var(--space-m)); }
+}

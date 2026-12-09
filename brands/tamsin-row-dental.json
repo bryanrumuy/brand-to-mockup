@@ -1,0 +1,355 @@
+{
+  "slug": "tamsin-row-dental",
+  "name": "Tamsin Row Dental",
+  "draft": true,
+  "industry": "General and family dentistry",
+  "conversionGoal": "booking",
+  "tone": {
+    "keywords": [
+      "unhurried",
+      "warm",
+      "straight-talking"
+    ],
+    "voice": "A dentist who has time to explain: calm, specific, a little dry. Talks about the visit, not about smiles.",
+    "avoid": [
+      "smile clichés",
+      "spa language",
+      "before-and-after promises",
+      "superlatives"
+    ]
+  },
+  "meta": {
+    "lang": "en",
+    "title": "Tamsin Row Dental — Unhurried general dentistry in Providence",
+    "description": "A two-dentist general practice on the East Side of Providence. Check-ups are booked for 45 minutes, so there is time to explain what we find."
+  },
+  "business": {
+    "phone": "(401) 555-0123",
+    "phoneHref": "tel:+14015550123",
+    "hours": "Mon–Fri, 8 am – 5 pm; Thursdays until 7 pm",
+    "address": [
+      "14 Tamsin Row",
+      "Providence, RI 02906"
+    ]
+  },
+  "ui": {
+    "skipToContent": "Skip to content",
+    "navLabel": "Main",
+    "mobileNavLabel": "Mobile",
+    "menuOpen": "Menu",
+    "menuClose": "Close"
+  },
+  "fonts": [
+    {
+      "family": "Newsreader Variable",
+      "src": "@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2",
+      "weight": "200 800"
+    },
+    {
+      "family": "Newsreader Variable",
+      "src": "@fontsource-variable/newsreader/files/newsreader-latin-opsz-italic.woff2",
+      "weight": "200 800",
+      "style": "italic"
+    },
+    {
+      "family": "Hanken Grotesk Variable",
+      "src": "@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2",
+      "weight": "100 900"
+    }
+  ],
+  "tokens": {
+    "color": {
+      "bg": "#F1EBE3",
+      "surface": "#E7DED2",
+      "ink": "#2B2420",
+      "inkMuted": "#5F554C",
+      "line": "#D8CEC1",
+      "lineStrong": "#8A7F74",
+      "field": "#FBF8F3",
+      "accent": "#44583B",
+      "accentHover": "#36472F",
+      "onAccent": "#FBF8F3",
+      "accentText": "#9A4A2B",
+      "inverseBg": "#2B2420",
+      "inverseInk": "#F1EBE3",
+      "inverseMuted": "#B9ADA1",
+      "inverseLine": "#4A4039",
+      "inverseAccentText": "#E3A07E",
+      "focus": "#44583B",
+      "inverseFocus": "#B7CBA6"
+    },
+    "font": {
+      "display": "'Newsreader Variable', 'Iowan Old Style', Georgia, serif",
+      "body": "'Hanken Grotesk Variable', 'Helvetica Neue', Arial, sans-serif",
+      "label": "'Hanken Grotesk Variable', 'Helvetica Neue', Arial, sans-serif",
+      "button": "'Hanken Grotesk Variable', 'Helvetica Neue', Arial, sans-serif",
+      "wordmark": "'Newsreader Variable', 'Iowan Old Style', Georgia, serif"
+    },
+    "type": {
+      "display": "clamp(2.75rem, 4.3vw, 4.5rem)",
+      "displayMobile": "clamp(2.75rem, 12.5vw, 3.5rem)",
+      "h2": "clamp(2.5rem, 4.8vw, 4.75rem)",
+      "h2Small": "clamp(2rem, 3vw, 2.75rem)",
+      "h3": "clamp(1.375rem, 1.8vw, 1.75rem)",
+      "lead": "clamp(1.125rem, 1.35vw, 1.3125rem)",
+      "body": "1.0625rem",
+      "small": "0.9375rem",
+      "label": "0.875rem",
+      "button": "1rem",
+      "huge": "clamp(3rem, 5.5vw, 5.5rem)",
+      "phoneMobile": "clamp(2.25rem, 11vw, 3rem)",
+      "wordmark": "1.625rem",
+      "footerMark": "clamp(3rem, 13vw, 12rem)",
+      "displayStack": "clamp(3rem, 7.5vw, 4.5rem)"
+    },
+    "leading": {
+      "display": "0.98",
+      "heading": "1.05",
+      "lead": "1.5",
+      "body": "1.6",
+      "tight": "1.2"
+    },
+    "weight": {
+      "display": "330",
+      "heading": "380",
+      "body": "400",
+      "strong": "600",
+      "label": "500",
+      "wordmark": "420"
+    },
+    "tracking": {
+      "display": "-0.022em",
+      "heading": "-0.01em",
+      "label": "0.01em",
+      "button": "0.01em",
+      "wordmark": "-0.01em"
+    },
+    "case": {
+      "display": "none",
+      "heading": "none",
+      "label": "none",
+      "button": "none",
+      "wordmark": "none"
+    },
+    "stretch": {
+      "display": "100%",
+      "heading": "100%",
+      "button": "100%"
+    },
+    "space": {
+      "3xs": "0.25rem",
+      "2xs": "0.5rem",
+      "xs": "0.75rem",
+      "s": "1rem",
+      "m": "1.5rem",
+      "l": "2rem",
+      "xl": "3rem",
+      "2xl": "4.5rem",
+      "3xl": "7rem",
+      "4xl": "10rem",
+      "section": "clamp(4.5rem, 9vw, 8.5rem)"
+    },
+    "radius": {
+      "control": "999px",
+      "media": "0",
+      "round": "50%",
+      "book": "0.375rem",
+      "page": "0.1875rem"
+    },
+    "line": {
+      "hairline": "1px",
+      "rule": "2px",
+      "heavy": "6px",
+      "focus": "3px"
+    },
+    "layout": {
+      "max": "90rem",
+      "gutter": "clamp(1.25rem, 3vw, 3rem)",
+      "measure": "34rem",
+      "navHeight": "4.75rem",
+      "hit": "3rem",
+      "footerCol": "12rem"
+    },
+    "motion": {
+      "fast": "180ms",
+      "slow": "520ms",
+      "settle": "900ms",
+      "ease": "cubic-bezier(0.25, 0.7, 0.25, 1)"
+    },
+    "brand": {
+      "paper": "#FBF8F3",
+      "rule": "#C9D4DD",
+      "margin": "#DDA593",
+      "clay": "#A2512F",
+      "pencil": "#7D766F",
+      "moss": "#44583B",
+      "cloth": "#3D4C35",
+      "clothEdge": "#2F3B29",
+      "ribbon": "#A2512F",
+      "ribbonDark": "#7E3D22",
+      "pageEdge": "#E4DBCE",
+      "spine": "#D9CFC1",
+      "bookTime": "4.25rem",
+      "bookRow": "2.875rem",
+      "bookHead": "4rem",
+      "cover": "0.75rem",
+      "pagePad": "clamp(1.75rem, 2.8vw, 2.75rem)",
+      "marginLine": "2.75rem",
+      "ribbonWidth": "0.875rem",
+      "ribbonDrop": "3.5rem",
+      "bleed": "clamp(1rem, 4vw, 4rem)",
+      "heroTop": "clamp(1.5rem, 3vh, 2.5rem)",
+      "spineWidth": "3.5rem",
+      "stripMark": "1.125rem",
+      "stripDot": "0.5rem",
+      "scribbleHeight": "1.5rem"
+    }
+  },
+  "images": {},
+  "sections": [
+    {
+      "type": "nav",
+      "variant": "bar",
+      "content": {
+        "style": "plain",
+        "sticky": true,
+        "wordmark": {
+          "primary": "Tamsin Row",
+          "secondary": "Dental"
+        },
+        "links": [
+          {
+            "label": "Visits",
+            "href": "#visits"
+          },
+          {
+            "label": "Your first appointment",
+            "href": "#first"
+          },
+          {
+            "label": "Fees",
+            "href": "#fees"
+          },
+          {
+            "label": "Find us",
+            "href": "#book"
+          }
+        ],
+        "showPhone": true,
+        "phoneLabel": "Call",
+        "cta": {
+          "label": "Book a check-up",
+          "href": "#book"
+        },
+        "actionBar": {
+          "call": "Call the front desk",
+          "cta": "Book a check-up"
+        }
+      }
+    },
+    {
+      "type": "hero",
+      "variant": "appointment-book",
+      "content": {
+        "headline": "Check-ups booked for *forty-five minutes,* not fifteen.",
+        "lead": "Tamsin Row is a two-dentist practice in a converted row house on the East Side. We see fewer people a day, so there is time to explain what we find, answer the question you were too rushed to ask last time, and finish the cleaning without hurrying.",
+        "cta": {
+          "label": "Book a check-up",
+          "href": "#book"
+        },
+        "phoneLabel": "Or call",
+        "book": {
+          "title": "This week",
+          "note": "Sample week. On a live site, open times come from the booking system.",
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "times": [
+            "8:00",
+            "9:15",
+            "10:30",
+            "11:45",
+            "1:30",
+            "2:45",
+            "4:00",
+            "5:15"
+          ],
+          "lunchAfter": "11:45",
+          "lunchLabel": "Lunch",
+          "lateOnly": {
+            "time": "5:15",
+            "day": "Thursday"
+          },
+          "open": [
+            {
+              "day": "Monday",
+              "time": "2:45",
+              "when": "2:45 pm",
+              "label": "Monday, 2:45 pm"
+            },
+            {
+              "day": "Tuesday",
+              "time": "9:15",
+              "when": "9:15 am",
+              "label": "Tuesday, 9:15 am"
+            },
+            {
+              "day": "Wednesday",
+              "time": "11:45",
+              "when": "11:45 am",
+              "label": "Wednesday, 11:45 am"
+            },
+            {
+              "day": "Thursday",
+              "time": "5:15",
+              "when": "5:15 pm",
+              "label": "Thursday, 5:15 pm"
+            },
+            {
+              "day": "Friday",
+              "time": "8:00",
+              "when": "8:00 am",
+              "label": "Friday, 8:00 am"
+            }
+          ],
+          "openWord": "open",
+          "takenLabel": "Booked",
+          "closedLabel": "Closed",
+          "mobileTitle": "Next open times",
+          "picked": "Held while you book:",
+          "hours": "45-minute visits, with time between them"
+        },
+        "seed": 11
+      }
+    },
+    {
+      "type": "footer",
+      "variant": "columns",
+      "content": {
+        "groups": [
+          {
+            "title": "Front desk",
+            "lines": [
+              "14 Tamsin Row",
+              "Providence, RI 02906",
+              "(401) 555-0123"
+            ]
+          },
+          {
+            "title": "Hours",
+            "lines": [
+              "Mon–Fri, 8 am – 5 pm",
+              "Thursdays until 7 pm"
+            ]
+          }
+        ],
+        "legal": "© 2026 Tamsin Row Dental",
+        "note": "Tamsin Row Dental is a fictional practice created for a design demo."
+      }
+    }
+  ]
+}

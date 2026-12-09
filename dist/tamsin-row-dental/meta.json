@@ -1,0 +1,22 @@
+{
+  "slug": "tamsin-row-dental",
+  "name": "Tamsin Row Dental",
+  "conversionGoal": "booking",
+  "sections": [
+    "nav/bar",
+    "hero/appointment-book",
+    "footer/columns"
+  ],
+  "images": [],
+  "screenshots": {
+    "desktop": "screenshots/desktop.jpg",
+    "mobile": "screenshots/mobile.jpg"
+  },
+  "timing": {
+    "validateMs": 11,
+    "assembleMs": 14,
+    "screenshotsMs": 1573,
+    "totalMs": 1598
+  },
+  "measuredAt": "2026-12-09T03:58:18.711Z"
+}
